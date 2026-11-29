@@ -39,11 +39,11 @@ body.modal-open { overflow: hidden; }
   place-items: center;
   background: var(--ink);
   color: #fff;
-  font-size: 24px;
+  font-size: 15px;
   font-weight: 900;
   letter-spacing: -.04em;
 }
-.brand h1 { margin: 0; font-size: 26px; letter-spacing: -.03em; }
+.brand h1 { margin: 0; font-size: clamp(20px, 4.4vw, 26px); letter-spacing: -.03em; line-height: 1.15; }
 .brand p { margin: 2px 0 0; color: var(--muted); font-size: 13px; }
 
 .search { display: grid; gap: 5px; min-width: min(360px, 100%); }
@@ -64,6 +64,16 @@ body.modal-open { overflow: hidden; }
   outline: none;
 }
 .search input:focus { border-color: #84adff; box-shadow: 0 0 0 4px #d1e0ff; }
+
+
+.preview-note {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 20px 12px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.45;
+}
 
 .chips {
   max-width: 1180px;
