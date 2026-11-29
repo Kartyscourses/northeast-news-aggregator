@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Kartys News</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="mark">K</span>
+      <div>
+        <h1>Kartys News</h1>
+        <p>Independent, readable, fast.</p>
+      </div>
+    </div>
+    <label class="search">
+      <span>Search</span>
+      <input id="search" type="search" placeholder="Search stories..." autocomplete="off">
+    </label>
+  </header>
+
+  <nav class="chips" id="chips" aria-label="Categories"></nav>
+
+  <main>
+    <section class="hero" id="hero"></section>
+    <section class="section-head">
+      <h2 id="section-title">Latest</h2>
+      <button id="clear-bookmarks" class="ghost" hidden>Clear bookmarks</button>
+    </section>
+    <section class="grid" id="grid"></section>
+    <p class="empty" id="empty" hidden>No stories match.</p>
+  </main>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close">×</button>
+      <p class="kicker" id="modal-kicker"></p>
+      <h2 id="modal-title"></h2>
+      <p class="byline" id="modal-byline"></p>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
