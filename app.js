@@ -7,7 +7,7 @@
       title: "A tiny robot learns the maze by making mistakes",
       category: "Tech",
       tone: "blue",
-      author: "Mira Chen",
+      author: "Sample Desk",
       date: "Nov 29, 2026",
       read: 4,
       summary: "A tabular Q-learning agent is enough to show the core loop: observe, act, reward, update.",
@@ -18,7 +18,7 @@
       title: "Why sleep may be the most practical memory tool",
       category: "Science",
       tone: "green",
-      author: "Dr. Anika Rao",
+      author: "Sample Desk",
       date: "Nov 29, 2026",
       read: 5,
       summary: "Consolidation research keeps pointing in the same direction: rest is part of the work.",
@@ -29,7 +29,7 @@
       title: "Small cities are rethinking the main street",
       category: "World",
       tone: "orange",
-      author: "Jon Bell",
+      author: "Sample Desk",
       date: "Nov 28, 2026",
       read: 6,
       summary: "Fewer parking spaces, more places to sit, and a willingness to test changes quickly.",
@@ -40,7 +40,7 @@
       title: "The browser is quietly becoming a better toolkit",
       category: "Tech",
       tone: "purple",
-      author: "S. Patel",
+      author: "Sample Desk",
       date: "Nov 28, 2026",
       read: 3,
       summary: "Canvas, local storage, and modern JavaScript cover more than people expect.",
@@ -51,7 +51,7 @@
       title: "The quiet business of boring software",
       category: "Business",
       tone: "slate",
-      author: "Lena Ortiz",
+      author: "Sample Desk",
       date: "Nov 27, 2026",
       read: 7,
       summary: "Reliable internal tools rarely make headlines, but they keep companies moving.",
@@ -62,7 +62,7 @@
       title: "Reading habits are shifting, not disappearing",
       category: "Culture",
       tone: "pink",
-      author: "R. Kim",
+      author: "Sample Desk",
       date: "Nov 27, 2026",
       read: 4,
       summary: "People still read. They just read in more formats and more places than before.",
@@ -73,7 +73,7 @@
       title: "A new material that gets tougher when stretched",
       category: "Science",
       tone: "green",
-      author: "E. Novak",
+      author: "Sample Desk",
       date: "Nov 26, 2026",
       read: 5,
       summary: "Researchers are finding clever ways to make soft materials behave less predictably.",
@@ -84,7 +84,7 @@
       title: "Open source maintainers are setting boundaries",
       category: "Tech",
       tone: "blue",
-      author: "T. Alvarez",
+      author: "Sample Desk",
       date: "Nov 26, 2026",
       read: 6,
       summary: "Saying no is becoming a survival skill for small projects with large audiences.",
@@ -95,7 +95,7 @@
       title: "City trees are infrastructure, not decoration",
       category: "World",
       tone: "green",
-      author: "N. Okafor",
+      author: "Sample Desk",
       date: "Nov 25, 2026",
       read: 4,
       summary: "Shade, drainage, and air quality make urban trees a practical investment.",
@@ -106,13 +106,15 @@
       title: "Focus is a system, not a personality trait",
       category: "Culture",
       tone: "orange",
-      author: "A. Brooks",
+      author: "Sample Desk",
       date: "Nov 25, 2026",
       read: 3,
       summary: "Environment design beats willpower more often than people admit.",
       body: "People talk about focus as if it were a character trait. It is usually a setup problem.\n\nA quiet room, a clear next step, and a phone in another room do more than a motivational slogan. The goal is to make the right action easy and the wrong action slightly annoying.\n\nThat is less dramatic than discipline. It is also more reliable."
     }
   ];
+
+  const SAMPLE_LABEL = "DEMO / SAMPLE – not real news";
 
   const CATEGORIES = ["All", "Tech", "Science", "World", "Business", "Culture", "Bookmarks"];
 
@@ -192,6 +194,7 @@
       <article class="hero-card" data-id="${a.id}">
         <div class="hero-art tone-${a.tone}">${a.category}</div>
         <div class="hero-copy">
+          <p class="sample-label">${SAMPLE_LABEL}</p>
           <p class="kicker">Top story</p>
           <h2>${a.title}</h2>
           <p>${a.summary}</p>
@@ -213,6 +216,7 @@
       <article class="card" data-id="${a.id}">
         <div class="thumb tone-${a.tone}">${a.category}</div>
         <div class="card-body">
+          <p class="sample-label">${SAMPLE_LABEL}</p>
           <div class="meta"><span>${a.category}</span><span>${a.read} min</span></div>
           <h3>${a.title}</h3>
           <p>${a.summary}</p>
